@@ -10,7 +10,7 @@
 
 </div>
 
-딜리버리 막내 대표와 유지보수팀이 함께 쓰는 관리 계정입니다.
+딜리버리 막내의 유지보수팀이 쓰는 관리 계정입니다.
 [@delivery-jr](https://github.com/delivery-jr)와 함께 [delivery-junior](https://github.com/delivery-junior) 조직의 공개 저장소를 관리합니다.
 
 ### 하는 일
