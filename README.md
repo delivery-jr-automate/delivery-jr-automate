@@ -18,10 +18,4 @@
 - **PR 리뷰**: 모든 PR을 리뷰합니다. 그중 AI가 작성한 리뷰에는 본문 끝에 `🤖 AI 자동 검토`라고 표시합니다.
 - **보안 신고**: [SECURITY.md](https://github.com/delivery-junior/node-iris/security/policy)에 따라 비공개 취약점 신고를 받고 처리합니다.
 
-### 관리하는 프로젝트
-| 프로젝트 | 설명 |
-|---|---|
-| [node-iris](https://github.com/delivery-junior/node-iris) | Iris 기반 TypeScript 카카오톡 봇 프레임워크 |
-| [create-node-iris-app](https://github.com/delivery-junior/create-node-iris-app) | node-iris 봇 프로젝트를 한 줄로 만드는 CLI |
-
 <sub>문의: admin@jr.delivery · https://jr.delivery</sub>
